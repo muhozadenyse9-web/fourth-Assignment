@@ -1,0 +1,95 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Navigation Bar */
+header {
+  position: fixed;
+  width: 100%;
+  background: rgba(0,0,0,0.6);
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.logo {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+}
+
+.navbar ul li {
+  margin-left: 20px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* Parallax Sections */
+.parallax {
+  height: 100vh;
+  position: relative;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* Your Images */
+.bg1 { background-image: url("bg1.jpg"); }
+.bg2 { background-image: url("bg2.jpg"); }
+.bg3 { background-image: url("bg3.jpg"); }
+
+/* Text on Parallax */
+.text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  text-shadow: 0 0 10px rgba(0,0,0,0.7);
+}
+
+.text h1 {
+  font-size: 48px;
+  letter-spacing: 4px;
+}
+
+/* Content Sections */
+.content {
+  padding: 80px 20px;
+  text-align: center;
+  background: #f4f4f4;
+}
+
+.content h2 {
+  margin-bottom: 15px;
+  font-size: 28px;
+}
